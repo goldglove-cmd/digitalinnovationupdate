@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create Habit</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Create a New Habit</h1>
+
+<form method="POST">
+
+<input type="text" name="habit_name" placeholder="Enter habit name" required>
+
+<button type="submit">Create Habit</button>
+
+</form>
+
+<br>
+
+{% if message %}
+<p>{{ message }}</p>
+{% endif %}
+
+<br>
+
+<a href="/dashboard">Back to Dashboard</a>
+
+</div>
+
+</body>
+</html>

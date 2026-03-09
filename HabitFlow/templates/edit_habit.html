@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1>Edit Habit</h1>
+
+<form method="POST">
+
+<input type="text" name="habit_name" value="{{ habit[0] }}" required>
+
+<button type="submit">Update Habit</button>
+
+</form>
+
+<br>
+
+<a href="/dashboard">Cancel</a>
+
+{% endblock %}

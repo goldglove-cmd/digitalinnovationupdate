@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>HabitFlow</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<nav>
+<a href="/">Home</a> |
+<a href="/dashboard">Dashboard</a> |
+<a href="/create_habit">Create Habit</a> |
+<a href="/logout">Logout</a>
+</nav>
+
+<hr>
+
+{% with messages = get_flashed_messages() %}
+{% if messages %}
+
+<div class="flash-messages">
+
+{% for message in messages %}
+<div class="flash">{{ message }}</div>
+{% endfor %}
+
+</div>
+
+{% endif %}
+{% endwith %}
+
+{% block content %}
+{% endblock %}
+
+</div>
+
+</body>
+</html>
